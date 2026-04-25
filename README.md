@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Todo Manager System
 
 Full-stack todo application with **Django REST Framework** backend and **Next.js** frontend.
@@ -149,3 +150,7 @@ Frontend runs at: **http://localhost:3000**
 | Variable              | Description    | Default                      |
 |-----------------------|----------------|------------------------------|
 | NEXT_PUBLIC_API_URL   | Backend API URL| http://localhost:8000/api    |
+=======
+# todo-manager-system
+Full-stack Todo application built with Django REST Framework, Next.js, and MySQL featuring JWT authentication and real-time task management.
+>>>>>>> e497e1ff538b129c923dfdcd39e85eeb20ea6ca2
